@@ -1,0 +1,14 @@
+{
+  "name": "epub-direction-converter",
+  "version": "1.0.0",
+  "description": "将EPUB电子书从竖排(vertical)转换为横排(horizontal)",
+  "main": "convert.js",
+  "scripts": {
+    "convert": "node convert.js"
+  },
+  "keywords": ["epub", "vertical", "horizontal", "tategaki", "yokogaki"],
+  "license": "MIT",
+  "dependencies": {
+    "adm-zip": "^0.5.10"
+  }
+}

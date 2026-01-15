@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Output directory (generated files)
+output/
+input/
+# Input directory (user's epub files)
+input/*.epub
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Optional npm cache directory
+.npm
+
+# Lock files (optional, uncomment if you want to ignore)
+# package-lock.json
